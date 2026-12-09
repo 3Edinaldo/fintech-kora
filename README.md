@@ -1,5 +1,17 @@
-# Kora — Minha conta
+# Kora Fintech
 
-Tela única do fintech Kora: saldo, Pix, extrato e cartão.
+Entrega FIAP — tela única de conta digital da fintech **Kora**.
 
-Abra o arquivo `index.html` no navegador. A página não depende de internet nem de instalação. O Tailwind CSS já está compilado em `css/tailwind.css`. A identidade visual (fontes, tabela e cartão) fica em `css/estilos.css`.
+## Como abrir
+
+Abra `index.html` no navegador (duplo clique). O Tailwind carrega via CDN (`cdn.tailwindcss.com`).
+
+## Arquivos
+
+- `index.html` — estrutura da tela
+- `styles.css` — identidade visual e estilos complementares
+- `assets/` — logo e ícones SVG
+
+## Repositório
+
+https://github.com/3Edinaldo/fintech-kora

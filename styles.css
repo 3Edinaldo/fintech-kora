@@ -1,0 +1,236 @@
+/* Kora Fintech — identidade visual (inspirada no protótipo AlertaBairro/Kora) */
+:root {
+  --ink: #071018;
+  --bg: #0b1520;
+  --bg-elev: #12202c;
+  --bg-soft: #182a38;
+  --line: #2a4050;
+  --line-soft: #213544;
+  --text: #eef4f7;
+  --muted: #8fa6b5;
+  --sea: #1dbf8a;
+  --sea-deep: #0f7a58;
+  --amber: #e8a23a;
+  --sky: #4eb3d4;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --font: "Sora", "Segoe UI", sans-serif;
+  --display: "Fraunces", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(29, 191, 138, 0.14), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(78, 179, 212, 0.12), transparent 50%),
+    linear-gradient(180deg, #08121a 0%, var(--bg) 42%, #0a141c 100%);
+}
+
+.font-display {
+  font-family: var(--display);
+}
+
+.panel {
+  background: linear-gradient(180deg, rgba(24, 42, 56, 0.94), rgba(14, 26, 36, 0.98));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.panel-soft {
+  background: rgba(18, 32, 44, 0.88);
+  border: 1px solid var(--line-soft);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--line);
+  background: rgba(18, 32, 44, 0.85);
+  color: var(--muted);
+}
+
+.chip::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.chip-live {
+  color: #b8f5d9;
+  border-color: rgba(29, 191, 138, 0.45);
+  background: rgba(15, 70, 52, 0.45);
+}
+
+.chip-sky {
+  color: #c7ebf7;
+  border-color: rgba(78, 179, 212, 0.4);
+  background: rgba(24, 70, 88, 0.45);
+}
+
+.chip-amber {
+  color: #ffd9a0;
+  border-color: rgba(232, 162, 58, 0.45);
+  background: rgba(90, 55, 12, 0.45);
+}
+
+.nav-link {
+  color: var(--muted);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.nav-link-active {
+  color: #042217;
+  background: linear-gradient(180deg, #2ad39a, var(--sea));
+  box-shadow: 0 6px 16px rgba(29, 191, 138, 0.28);
+}
+
+.action-tile {
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.action-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(29, 191, 138, 0.45);
+  background: rgba(24, 42, 56, 0.95);
+}
+
+.barra-meta {
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(42, 64, 80, 0.9);
+  overflow: hidden;
+}
+
+.barra-meta span {
+  display: block;
+  height: 100%;
+  width: 68%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--sea), var(--amber));
+}
+
+.cartao-kora {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(232, 162, 58, 0.28), transparent 34%),
+    radial-gradient(circle at 10% 90%, rgba(78, 179, 212, 0.18), transparent 40%),
+    linear-gradient(145deg, #164a3c 0%, #0b1c24 58%, #10231c 100%);
+  border: 1px solid rgba(42, 64, 80, 0.9);
+  box-shadow: var(--shadow);
+}
+
+.cartao-chip {
+  width: 2.1rem;
+  height: 1.55rem;
+  border-radius: 0.35rem;
+  background: linear-gradient(135deg, #f3e2b4, #c8963e 55%, #8c6424);
+  box-shadow: inset 0 0 0 1px rgba(7, 16, 24, 0.25);
+}
+
+.extrato {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.extrato th {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.extrato td {
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: middle;
+}
+
+.extrato tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.valor-entrada {
+  color: #7dffc5;
+  font-weight: 600;
+}
+
+.valor-saida {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.mark {
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 0.85rem;
+  background:
+    linear-gradient(145deg, rgba(29, 191, 138, 0.95), rgba(15, 122, 88, 0.9) 55%, rgba(78, 179, 212, 0.75));
+  box-shadow: 0 8px 20px rgba(29, 191, 138, 0.25);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(29, 191, 138, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(29, 191, 138, 0);
+  }
+}
+
+.animate-rise {
+  animation: rise-in 0.55s ease both;
+}
+
+.animate-rise-delay {
+  animation: rise-in 0.7s ease 0.08s both;
+}
+
+.animate-rise-late {
+  animation: rise-in 0.8s ease 0.16s both;
+}
+
+.live-dot {
+  animation: pulse-soft 2.4s ease-in-out infinite;
+}
